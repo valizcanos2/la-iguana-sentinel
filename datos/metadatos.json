@@ -1,0 +1,30 @@
+{
+  "referencia": 451167,
+  "cuenca": 514963,
+  "corredor": 35453,
+  "referencia_corredor": 24068,
+  "poligonos": 3539,
+  "ids": 4208,
+  "predictores": [
+    "NDVI_mediana",
+    "NDVI_IQR",
+    "NDVI_P10",
+    "NDVI_P90",
+    "NDVI_Sen_anual",
+    "NDMI_mediana",
+    "NDMI_IQR",
+    "NDMI_P10",
+    "NDMI_P90",
+    "NDMI_Sen_anual",
+    "VV_db_mediana",
+    "VV_db_IQR",
+    "VH_db_mediana",
+    "VH_db_IQR",
+    "VH_VV_mediana",
+    "VH_VV_IQR",
+    "NDVI_2020",
+    "NDMI_2020",
+    "NDVI_2021",
+    "NDMI_2021"
+  ]
+}
