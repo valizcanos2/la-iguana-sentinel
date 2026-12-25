@@ -37,6 +37,16 @@ Abre `trabajo/demo/09_comparacion.csv`. Las filas de la prueba **principal** deb
 
 La serie óptica mejora la discriminación en los sitios estudiados. El cambio al añadir radar es +0,0074, con un intervalo pareado del 95 % de −0,0122 a +0,0272. El radar aporta observaciones durante vacíos ópticos. La mejora en clasificación sigue siendo incierta.
 
+## Productos disponibles
+
+Puedes inspeccionar las capas en QGIS antes de procesar la serie completa. Los ZIP contienen un inventario con el nombre de cada banda, proyección, dimensiones y SHA-256. Descomprímelos fuera de `trabajo/` para conservarlos como referencia independiente de tus ejecuciones.
+
+| Objetivo | Descarga | Qué abrir primero |
+|---|---|---|
+| SO1 | [72 compuestos mensuales · 4,86 GB](https://github.com/valizcanos2/la-iguana/releases/tag/so1-2020-2025) | `SO1_LaIguana_2020-07.tif` para revisar la grilla y la calidad por sensor |
+| SO2 | [Terreno y drenaje · 30 MB](https://github.com/valizcanos2/la-iguana/releases/download/v1.0.0/SO2_LaIguana.zip) | `hidro_SO1_10m.tif` y `frecuencia_seleccion.tif` |
+| SO3 | [Series y evaluación · 146 MB](https://github.com/valizcanos2/la-iguana/releases/download/v1.0.0/SO3_LaIguana.zip) | `serie/04_descriptores.tif` y `evaluacion/09_comparacion.csv` |
+
 ## Cómo se conectan los objetivos
 
 ```mermaid
