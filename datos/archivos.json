@@ -1,0 +1,290 @@
+{
+  "SO1_LaIguana_2020-01.tif": {
+    "bytes": 73928884,
+    "sha256": "806635c4b94d308b33072258508b86ac0e732f80065bd078b1a352de61c3f6f6"
+  },
+  "SO1_LaIguana_2020-02.tif": {
+    "bytes": 74055273,
+    "sha256": "8d79696d0122115538aee277dbd7928e4dd96aa63ed8b7a751bc24795a410556"
+  },
+  "SO1_LaIguana_2020-03.tif": {
+    "bytes": 72565678,
+    "sha256": "352532838e6c401df5fa54f39cedf65af284d48596f4a77c19c416b585628f64"
+  },
+  "SO1_LaIguana_2020-04.tif": {
+    "bytes": 62563056,
+    "sha256": "987badeb8876c2ae083e0a3571f5e061e1d07f6a7e6375a14b495ccb5d65b464"
+  },
+  "SO1_LaIguana_2020-05.tif": {
+    "bytes": 73458433,
+    "sha256": "85571a953fd519f5402dbfa06b3eb6200a6afb89cdd5367830206e340893de3b"
+  },
+  "SO1_LaIguana_2020-06.tif": {
+    "bytes": 71345330,
+    "sha256": "4a3ff8f7c47e159f00af085b9894abf688520178dd8611c41bca520106c725b9"
+  },
+  "SO1_LaIguana_2020-07.tif": {
+    "bytes": 72177442,
+    "sha256": "713409b851ecc18318afd23bf3d7c6e105f9b5b88f1a1756173f5d1528c86da6"
+  },
+  "SO1_LaIguana_2020-08.tif": {
+    "bytes": 73267961,
+    "sha256": "23150865f129b22467e887e9b5689521b4440ed9a738db9b15f4e9214fdb4c97"
+  },
+  "SO1_LaIguana_2020-09.tif": {
+    "bytes": 72347736,
+    "sha256": "6c110d86d85d1aaba0e325c8caf8ab4339ac6714f68dc53a567be467886f0808"
+  },
+  "SO1_LaIguana_2020-10.tif": {
+    "bytes": 73049079,
+    "sha256": "fd535adbc20de81f728204ddfee3a371bffdb3beedbbb125a2b0b2b4046cbb6e"
+  },
+  "SO1_LaIguana_2020-11.tif": {
+    "bytes": 71274906,
+    "sha256": "3e5ab25168b660cd9673e2ead65608592126b31e0d552cce81abe1cc00142cab"
+  },
+  "SO1_LaIguana_2020-12.tif": {
+    "bytes": 68287332,
+    "sha256": "814a507efc05dccb9df0a603aec5aa00d6ea11b75f2368a61d2ed946837f15b8"
+  },
+  "SO1_LaIguana_2021-01.tif": {
+    "bytes": 73182284,
+    "sha256": "328184c2215e5307cc9432f2ea5f9e62ead42965a94f78cea4b9c2041cb5ce04"
+  },
+  "SO1_LaIguana_2021-02.tif": {
+    "bytes": 61634512,
+    "sha256": "06605b4c47723938650896bd8b9fd7e8ec964d865dcca3e4e76ea15c1970f554"
+  },
+  "SO1_LaIguana_2021-03.tif": {
+    "bytes": 43767564,
+    "sha256": "d32cde67708efc7a0679c7f8021fd849729c628a3688899085cc9632e9a12209"
+  },
+  "SO1_LaIguana_2021-04.tif": {
+    "bytes": 70721285,
+    "sha256": "9b8c733a72819c5b210ea78468a537aa179f18da96b5485e1a0083c9b7f47f0e"
+  },
+  "SO1_LaIguana_2021-05.tif": {
+    "bytes": 71553350,
+    "sha256": "3ccd247c88ece135ecf48bf4d7298680cc08b08309d37d32b40da5eb65701780"
+  },
+  "SO1_LaIguana_2021-06.tif": {
+    "bytes": 69768237,
+    "sha256": "32d58d786ad82969a7abdadf66f7abfdcd08e467756654cd8fa30f9701856680"
+  },
+  "SO1_LaIguana_2021-07.tif": {
+    "bytes": 71486490,
+    "sha256": "4eeef753a931534dec9467674a1b3635330bfce83cade8b01f1a7623bab0082f"
+  },
+  "SO1_LaIguana_2021-08.tif": {
+    "bytes": 69572862,
+    "sha256": "056558ba259739a70a699c735801e7ab52508951dd1b418a4bb12acdc8d7553b"
+  },
+  "SO1_LaIguana_2021-09.tif": {
+    "bytes": 73198660,
+    "sha256": "13966931ef02bc6ab89d6c7ee44082d031f0b0f67e84062c748959d69ceedbca"
+  },
+  "SO1_LaIguana_2021-10.tif": {
+    "bytes": 71807932,
+    "sha256": "6db9f446310241b5daa20cacc847211ef73550276448059377875ba1909d2b69"
+  },
+  "SO1_LaIguana_2021-11.tif": {
+    "bytes": 58447438,
+    "sha256": "914e45adc0d7d68e554714ba4015606abef161b003d1f84d8dafa65612146f23"
+  },
+  "SO1_LaIguana_2021-12.tif": {
+    "bytes": 65697586,
+    "sha256": "8fdaea1e566b2d83ad288b04762bfb65f2776f622be7040d6ad67d4fe7d7ee74"
+  },
+  "SO1_LaIguana_2022-01.tif": {
+    "bytes": 56846490,
+    "sha256": "1497ccd6fecfdae8614cf97ef1f5e2fd73fb4ee78de62a1f7624b72235b9ad9d"
+  },
+  "SO1_LaIguana_2022-02.tif": {
+    "bytes": 43374834,
+    "sha256": "baa385a4ab925cb3a594cfed6bceeaafeac71f3fe782a6bd2671598d4b31b4d0"
+  },
+  "SO1_LaIguana_2022-03.tif": {
+    "bytes": 59102718,
+    "sha256": "08f5ed1a97a166505ddc0f26202568e6f1794249d1f2504129f03ddf3f021740"
+  },
+  "SO1_LaIguana_2022-04.tif": {
+    "bytes": 55565470,
+    "sha256": "519ebbc0bb0a90efe7b120d776a178830df7c230c4068b0552d240eb9cec9a9c"
+  },
+  "SO1_LaIguana_2022-05.tif": {
+    "bytes": 72092986,
+    "sha256": "22650acc1a4f8f18bd037668a345dc2a071f79d89309ea12efdaf2116d79cb46"
+  },
+  "SO1_LaIguana_2022-06.tif": {
+    "bytes": 59716167,
+    "sha256": "eb1c5a214c292a7ea1e81982fc41d3f18615833f8191a25b21cdc0f1840da4e7"
+  },
+  "SO1_LaIguana_2022-07.tif": {
+    "bytes": 69405020,
+    "sha256": "bf39c4fc416c56a022e25f7f034eef58233bbca1d97d810580be396dac5acf19"
+  },
+  "SO1_LaIguana_2022-08.tif": {
+    "bytes": 70416576,
+    "sha256": "823a3626e495a91c5f1362f7879d522764521569db6f96a4e523682763555f8a"
+  },
+  "SO1_LaIguana_2022-09.tif": {
+    "bytes": 73123009,
+    "sha256": "08cadf01375ea1c5223ed352921b848a5e67f97f695de9407bac6fb35b7764bc"
+  },
+  "SO1_LaIguana_2022-10.tif": {
+    "bytes": 63020697,
+    "sha256": "8ec1146cfd448c06e6391cfc9bb395cb235c878aac32802d5916fc0404b6a38c"
+  },
+  "SO1_LaIguana_2022-11.tif": {
+    "bytes": 45327926,
+    "sha256": "20d8517554f39f331dffa1d2643c1e1c3bf7d5814a0af687ae5a3820466c79b1"
+  },
+  "SO1_LaIguana_2022-12.tif": {
+    "bytes": 62034078,
+    "sha256": "b622110d5ef4bd72120b97848b1a8e98bd6b9c531555c34b963b0f81bf782691"
+  },
+  "SO1_LaIguana_2023-01.tif": {
+    "bytes": 73520533,
+    "sha256": "9e809b4fbd9286bedc2372dce102806903ebe56413499931429adbc044503fa9"
+  },
+  "SO1_LaIguana_2023-02.tif": {
+    "bytes": 70916110,
+    "sha256": "5d3bfa87e690c3d0a5bfb62a57923b4e716ed5fa8da3170713cc36b8af96ebb9"
+  },
+  "SO1_LaIguana_2023-03.tif": {
+    "bytes": 69350400,
+    "sha256": "f0cdd09f7f0d76da66633d1c8cda2e5e8282e8cfdf58f9a0b04c80250b5547d8"
+  },
+  "SO1_LaIguana_2023-04.tif": {
+    "bytes": 69535940,
+    "sha256": "dde43303f50ee5c0632588b871f9969f3448247e4f02e36946fd959a2bbef055"
+  },
+  "SO1_LaIguana_2023-05.tif": {
+    "bytes": 73518297,
+    "sha256": "2332ad1a059a0a34af963b27953948886a3af05a2f4a6ecc3271c78340b74bfb"
+  },
+  "SO1_LaIguana_2023-06.tif": {
+    "bytes": 73440405,
+    "sha256": "7f8c9faf8c16d80ded1b47ebdb7af4cb6063f6fd75616bfe4bc2226460c1d82e"
+  },
+  "SO1_LaIguana_2023-07.tif": {
+    "bytes": 73565536,
+    "sha256": "07f214ed2197f9818d23d75bce5d7f384535423f7645b44d5ae7ea3bf6af3d3c"
+  },
+  "SO1_LaIguana_2023-08.tif": {
+    "bytes": 73448723,
+    "sha256": "f25e178c271684c4da05d8f3c83e98fe6e47b8d1076908dc95a13fb5a6344a69"
+  },
+  "SO1_LaIguana_2023-09.tif": {
+    "bytes": 73152767,
+    "sha256": "8be8ee9f79a9abafc1421f35647839cbc7b92f0f0f78c53e1e48c15b7912dd0b"
+  },
+  "SO1_LaIguana_2023-10.tif": {
+    "bytes": 65272849,
+    "sha256": "3a2abe3c88a080342e528bf3ea786c565ce3367f383c960a45ff914193f80aa3"
+  },
+  "SO1_LaIguana_2023-11.tif": {
+    "bytes": 71960849,
+    "sha256": "9834cf076b02aa19744136b78fb2894820f95704b8c690d6712f7dc947fbcf0a"
+  },
+  "SO1_LaIguana_2023-12.tif": {
+    "bytes": 72592817,
+    "sha256": "829df230396bf73a3adddae2333e6a1fb29897cd70c321cb1bf00a75932e543b"
+  },
+  "SO1_LaIguana_2024-01.tif": {
+    "bytes": 74091265,
+    "sha256": "e3befa0fbfde0aa2ff6e4b31b2e12068db4a59a7c5bcd31c75409614b548942e"
+  },
+  "SO1_LaIguana_2024-02.tif": {
+    "bytes": 73592645,
+    "sha256": "3ad0e900a9935ff3cec0407cca278257f963561235ed4b809f82ac7ed6695983"
+  },
+  "SO1_LaIguana_2024-03.tif": {
+    "bytes": 65064253,
+    "sha256": "678942d9f8af7b1afb8640058a1cf59469761ab3553ab7ac70878f9f349d4f70"
+  },
+  "SO1_LaIguana_2024-04.tif": {
+    "bytes": 68931979,
+    "sha256": "6c35e2dc46906365bb60bd553602032caa23a706ec91922e8e74ca1c2281f1a3"
+  },
+  "SO1_LaIguana_2024-05.tif": {
+    "bytes": 53156187,
+    "sha256": "af8aee85de89bd98b410f5d85b3d3b8d701eb887b578a1a40d30e6edac3e21d5"
+  },
+  "SO1_LaIguana_2024-06.tif": {
+    "bytes": 72562058,
+    "sha256": "b95e726e38f215eb5b7e1eeefb56f3b528ad3aadef12fe7ce9618e653f84a0f0"
+  },
+  "SO1_LaIguana_2024-07.tif": {
+    "bytes": 73775209,
+    "sha256": "8e74fed0e3f3605be11ed33edb1d289de9a37e74a26672d2c85a7383ba1b560e"
+  },
+  "SO1_LaIguana_2024-08.tif": {
+    "bytes": 73372693,
+    "sha256": "4ef941e6613b57edca6641752694170caaffc690e1a123b199fb90bf3d76c006"
+  },
+  "SO1_LaIguana_2024-09.tif": {
+    "bytes": 72123558,
+    "sha256": "8b39601d329cd387b6a847a7c8237c1395bcc8b8de81dfa00dba5511855baad6"
+  },
+  "SO1_LaIguana_2024-10.tif": {
+    "bytes": 63639098,
+    "sha256": "c6caa069048d58357423c5691d1ab40363452786d5e2d7dad80a5e4ad112a969"
+  },
+  "SO1_LaIguana_2024-11.tif": {
+    "bytes": 56528161,
+    "sha256": "302647d664a08a8f76b7b603d19876c08acdde36d2de6eb5295fcf58ba15fcf1"
+  },
+  "SO1_LaIguana_2024-12.tif": {
+    "bytes": 73387276,
+    "sha256": "2116fa7976cd07653ab380eb5a09e0c32bdfcfffe8f067faf6645a29f5784d17"
+  },
+  "SO1_LaIguana_2025-01.tif": {
+    "bytes": 73809130,
+    "sha256": "20d9a223baf3bb6a0a62b2e6fa2bbac19ecea5eacff0e3d60f2ad1f0d3ea0a5f"
+  },
+  "SO1_LaIguana_2025-02.tif": {
+    "bytes": 26037542,
+    "sha256": "63a9542e53ff58b563bd5efdcbc6701f996292da8ebc77889e721c2d2eca8f53"
+  },
+  "SO1_LaIguana_2025-03.tif": {
+    "bytes": 58176375,
+    "sha256": "a7c08c24006e6ddae116921d5e00159e5e50557af26e2ce7ea77ce3903c04e28"
+  },
+  "SO1_LaIguana_2025-04.tif": {
+    "bytes": 67456200,
+    "sha256": "6f68ccd239ce16d264a6e48da472d695e98e47cf38062fb411fe491c36b13de6"
+  },
+  "SO1_LaIguana_2025-05.tif": {
+    "bytes": 73227025,
+    "sha256": "fa1dec7d8e7dc0d6720feb9f82e4df6eda055c40cb40914741bdfda787da391c"
+  },
+  "SO1_LaIguana_2025-06.tif": {
+    "bytes": 73840174,
+    "sha256": "401e3d1438cc12d284375785089933638ddb021090f2be7a7156548d7c70b08f"
+  },
+  "SO1_LaIguana_2025-07.tif": {
+    "bytes": 69175512,
+    "sha256": "05d622ef4132f9cbe0532107df2eca482b87a3b65eec840009f1dcb4335d2574"
+  },
+  "SO1_LaIguana_2025-08.tif": {
+    "bytes": 70353497,
+    "sha256": "cc9c5f703ad460c4e67c9741030fac7864cc47badc275416f6fc68e18b6ae814"
+  },
+  "SO1_LaIguana_2025-09.tif": {
+    "bytes": 72552277,
+    "sha256": "bbbe3d910453c511f44ecd058c98d56fe161b4d1c0b3e188a1dea26c53f06ea6"
+  },
+  "SO1_LaIguana_2025-10.tif": {
+    "bytes": 64024900,
+    "sha256": "19a556d2f1f82bf68076d832687737c397190b2220fb10c8892baf3896ce96b5"
+  },
+  "SO1_LaIguana_2025-11.tif": {
+    "bytes": 72011823,
+    "sha256": "e342cb91fd44cf9eb608abb86cc5f330c1082b3e07ec1a7e09413830ec9e3157"
+  },
+  "SO1_LaIguana_2025-12.tif": {
+    "bytes": 69067830,
+    "sha256": "1fb143a576fceecc549497e0b02f6e7683e897df323fb11510f1732dd7188da2"
+  }
+}
